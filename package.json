@@ -39,7 +39,7 @@
   "devDependencies": {
     "@babel/preset-react": "^7.29.17",
     "@playwright/test": "^1.65.2",
-    "@storybook/react": "^10.6.9",
+    "@storybook/react": "^11.0.2",
     "@storybook/react-webpack5": "^10.6.9",
     "gatsby-plugin-webpack-bundle-analyser-v2": "1.1.32",
     "storybook": "^10.6.0",
